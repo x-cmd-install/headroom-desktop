@@ -14,15 +14,15 @@ x install headroom-desktop
 
 ## Code insight
 
-Total: **156,322** lines of code across **107** files in the top 5 languages.
+Total: **157,315** lines of code across **107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 100,270 | 11,156 | 7,562 | 33 |
-| JavaScript | 20,253 | 331 | 113 | 4 |
-| Tsx | 12,527 | 1,160 | 761 | 32 |
-| TypeScript | 9,929 | 1,455 | 1,342 | 37 |
-| Css | 5,241 | 187 | 939 | 1 |
+| Rust | 101,064 | 11,209 | 7,614 | 33 |
+| JavaScript | 20,465 | 332 | 113 | 4 |
+| Tsx | 12,514 | 1,160 | 761 | 32 |
+| TypeScript | 9,942 | 1,455 | 1,344 | 37 |
+| Css | 5,232 | 185 | 937 | 1 |
 
 ## Source
 
@@ -32,43 +32,43 @@ Total: **156,322** lines of code across **107** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.69-rc.7` (2026-11-26)
-- **Last commit**: 2026-11-25
+- **Latest**: `v0.9.70-rc.2` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 661 · **Forks**: 73 · **Open issues**: 17 · **Contributors**: 6
+- **Stars**: 660 · **Forks**: 73 · **Open issues**: 17 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 176 · **Open PRs**: 7 · **Closed issues**: 15 · **Open issues**: 2 · **Commits**: 2480
+- **Releases**: 118 · **Merged PRs**: 177 · **Open PRs**: 8 · **Closed issues**: 15 · **Open issues**: 2 · **Commits**: 2525
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 37 | 30 | 5 | 0 | 0 | 214 |
-| last60d | 2026-10-03 | 60 | 69 | 7 | 1 | 0 | 748 |
-| 90d | 2026-09-03 | 87 | 119 | 7 | 2 | 0 | 1254 |
-| last180d | 2026-06-05 | 100 | 160 | 7 | 8 | 0 | 1944 |
-| 360d | 2025-12-07 | 100 | 176 | 7 | 15 | 2 | 2193 |
-| last720d | 2024-12-12 | 100 | 176 | 7 | 15 | 2 | 2480 |
+| 30d | 2026-11-04 | 35 | 19 | 6 | 0 | 0 | 256 |
+| last60d | 2026-10-05 | 58 | 68 | 8 | 1 | 0 | 790 |
+| 90d | 2026-09-05 | 85 | 119 | 8 | 2 | 0 | 1296 |
+| last180d | 2026-06-07 | 100 | 161 | 8 | 8 | 0 | 1986 |
+| 360d | 2025-12-09 | 100 | 177 | 8 | 15 | 2 | 2235 |
+| last720d | 2024-12-14 | 100 | 177 | 8 | 15 | 2 | 2525 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Headroom_0.9.68_amd64.AppImage](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_amd64.AppImage) | 84.0 MiB | `other` |
-| [Headroom_0.9.68_amd64.AppImage.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_amd64.AppImage.sig) | 420 B | `other` |
-| [Headroom_0.9.68_amd64.deb](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_amd64.deb) | 12.7 MiB | `runtime/deb/amd64` |
-| [Headroom_0.9.68_amd64.deb.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_amd64.deb.sig) | 416 B | `other` |
-| [Headroom_0.9.68_mac.app.tar.gz](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_mac.app.tar.gz) | 21.7 MiB | `native/unknown` |
-| [Headroom_0.9.68_mac.app.tar.gz.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_mac.app.tar.gz.sig) | 408 B | `other` |
-| [Headroom_0.9.68_mac.dmg](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_mac.dmg) | 21.3 MiB | `other` |
-| [Headroom_0.9.68_x64-setup.exe](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_x64-setup.exe) | 9.0 MiB | `other` |
-| [Headroom_0.9.68_x64-setup.exe.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/Headroom_0.9.68_x64-setup.exe.sig) | 420 B | `other` |
-| [latest.json](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.68/latest.json) | 3.2 KiB | `other` |
+| [Headroom_0.9.69_amd64.AppImage](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_amd64.AppImage) | 84.0 MiB | `other` |
+| [Headroom_0.9.69_amd64.AppImage.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_amd64.AppImage.sig) | 420 B | `other` |
+| [Headroom_0.9.69_amd64.deb](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_amd64.deb) | 12.7 MiB | `runtime/deb/amd64` |
+| [Headroom_0.9.69_amd64.deb.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_amd64.deb.sig) | 416 B | `other` |
+| [Headroom_0.9.69_mac.app.tar.gz](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_mac.app.tar.gz) | 21.8 MiB | `native/unknown` |
+| [Headroom_0.9.69_mac.app.tar.gz.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_mac.app.tar.gz.sig) | 408 B | `other` |
+| [Headroom_0.9.69_mac.dmg](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_mac.dmg) | 21.4 MiB | `other` |
+| [Headroom_0.9.69_x64-setup.exe](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_x64-setup.exe) | 9.1 MiB | `other` |
+| [Headroom_0.9.69_x64-setup.exe.sig](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/Headroom_0.9.69_x64-setup.exe.sig) | 420 B | `other` |
+| [latest.json](https://github.com/gglucass/headroom-desktop/releases/download/v0.9.69/latest.json) | 3.3 KiB | `other` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for headroom-desktop lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:01:40Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:40:51Z._
