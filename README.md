@@ -48,12 +48,12 @@ Total: **157,315** lines of code across **107** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 35 | 19 | 6 | 0 | 0 | 256 |
-| last60d | 2026-10-05 | 58 | 68 | 8 | 1 | 0 | 790 |
-| 90d | 2026-09-05 | 85 | 119 | 8 | 2 | 0 | 1296 |
-| last180d | 2026-06-07 | 100 | 161 | 8 | 8 | 0 | 1986 |
-| 360d | 2025-12-09 | 100 | 177 | 8 | 15 | 2 | 2235 |
-| last720d | 2024-12-14 | 100 | 177 | 8 | 15 | 2 | 2525 |
+| 30d | 2026-11-05 | 34 | 19 | 6 | 0 | 0 | 256 |
+| last60d | 2026-10-06 | 56 | 66 | 8 | 1 | 0 | 790 |
+| 90d | 2026-09-06 | 85 | 116 | 8 | 2 | 0 | 1296 |
+| last180d | 2026-06-08 | 100 | 161 | 8 | 8 | 0 | 1986 |
+| 360d | 2025-12-10 | 100 | 177 | 8 | 15 | 2 | 2235 |
+| last720d | 2024-12-15 | 100 | 177 | 8 | 15 | 2 | 2525 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for headroom-desktop lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:40:51Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:01:07Z._
