@@ -38,7 +38,7 @@ Total: **157,315** lines of code across **107** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 660 · **Forks**: 73 · **Open issues**: 17 · **Contributors**: 6
+- **Stars**: 661 · **Forks**: 73 · **Open issues**: 17 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **157,315** lines of code across **107** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 34 | 19 | 6 | 0 | 0 | 256 |
-| last60d | 2026-10-06 | 56 | 66 | 8 | 1 | 0 | 790 |
-| 90d | 2026-09-06 | 85 | 116 | 8 | 2 | 0 | 1296 |
-| last180d | 2026-06-08 | 100 | 161 | 8 | 8 | 0 | 1986 |
-| 360d | 2025-12-10 | 100 | 177 | 8 | 15 | 2 | 2235 |
-| last720d | 2024-12-15 | 100 | 177 | 8 | 15 | 2 | 2525 |
+| 30d | 2026-11-06 | 34 | 19 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 55 | 65 | 8 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 83 | 114 | 8 | 2 | 0 | 0 |
+| last180d | 2026-06-09 | 100 | 161 | 8 | 8 | 0 | 0 |
+| 360d | 2025-12-11 | 100 | 177 | 8 | 15 | 2 | 0 |
+| last720d | 2024-12-16 | 100 | 177 | 8 | 15 | 2 | 2525 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for headroom-desktop lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:01:07Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T06:51:54Z._
