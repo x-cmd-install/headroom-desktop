@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 88078840,
       "digest": "sha256:dac12b08994e1427c79d0a44ebecf7337c1aeaa46b4253b21442412ffd303674",
-      "download_count": 26,
+      "download_count": 32,
       "created_at": "2026-12-08T15:25:25Z",
       "updated_at": "2026-12-08T15:25:28Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/Headroom_0.9.71_amd64.AppImage"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 13352408,
       "digest": "sha256:480078861cb736350b95b6c9aeeb4cb91fed5190bf5716b61efe12ef406adead",
-      "download_count": 39,
+      "download_count": 47,
       "created_at": "2026-12-08T15:25:25Z",
       "updated_at": "2026-12-08T15:25:26Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/Headroom_0.9.71_amd64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 22949411,
       "digest": "sha256:188b384a0c727e94f33991be7a68d8e66ae7ef0cc2ce864cdecc2055773d38b7",
-      "download_count": 742,
+      "download_count": 782,
       "created_at": "2026-12-08T15:16:59Z",
       "updated_at": "2026-12-08T15:17:01Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/Headroom_0.9.71_mac.app.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22533633,
       "digest": "sha256:0cc22620cd69f2e6b1983afc627aae26ad595b637ec01520e2f248c3dc10b72e",
-      "download_count": 190,
+      "download_count": 237,
       "created_at": "2026-12-08T15:16:57Z",
       "updated_at": "2026-12-08T15:16:58Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/Headroom_0.9.71_mac.dmg"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9567928,
       "digest": "sha256:2aced547b999ce46bf1a335e4545a60e18dc94e8db838c91260e6ec8a7724d08",
-      "download_count": 597,
+      "download_count": 652,
       "created_at": "2026-12-08T15:40:01Z",
       "updated_at": "2026-12-08T15:40:02Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/Headroom_0.9.71_x64-setup.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 420,
       "digest": "sha256:088311353b5af581d6c3e32b125ecd266bcc250979367b36af2da3d50093a5ae",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T15:40:01Z",
       "updated_at": "2026-12-08T15:40:01Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/Headroom_0.9.71_x64-setup.exe.sig"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3310,
       "digest": "sha256:4d9d113abce9d79a5416465256b8c1a9d45bac946e23513a13f8c1a955284aa9",
-      "download_count": 44887,
+      "download_count": 59072,
       "created_at": "2026-12-08T15:40:59Z",
       "updated_at": "2026-12-08T15:41:00Z",
       "browser_download_url": "https://github.com/gglucass/headroom-desktop/releases/download/v0.9.71/latest.json"
