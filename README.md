@@ -32,28 +32,28 @@ Total: **158,291** lines of code across **107** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.72-rc.3` (2026-12-08)
+- **Latest**: `v0.9.72-rc.4` (2026-12-08)
 - **Last commit**: 2026-12-08
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 661 · **Forks**: 73 · **Open issues**: 17 · **Contributors**: 6
+- **Stars**: 662 · **Forks**: 74 · **Open issues**: 17 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 179 · **Open PRs**: 8 · **Closed issues**: 15 · **Open issues**: 2 · **Commits**: 2574
+- **Releases**: 125 · **Merged PRs**: 179 · **Open PRs**: 9 · **Closed issues**: 15 · **Open issues**: 2 · **Commits**: 2574
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 33 | 10 | 6 | 0 | 0 | 121 |
-| last60d | 2026-10-17 | 55 | 50 | 8 | 0 | 0 | 522 |
-| 90d | 2026-09-17 | 84 | 112 | 8 | 2 | 0 | 1279 |
-| last180d | 2026-06-19 | 100 | 162 | 8 | 7 | 0 | 1969 |
-| 360d | 2025-12-21 | 100 | 179 | 8 | 15 | 2 | 2280 |
-| last720d | 2024-12-26 | 100 | 179 | 8 | 15 | 2 | 2574 |
+| 30d | 2026-11-17 | 31 | 9 | 7 | 0 | 0 | 121 |
+| last60d | 2026-10-18 | 55 | 49 | 9 | 0 | 0 | 522 |
+| 90d | 2026-09-18 | 84 | 112 | 9 | 2 | 0 | 1279 |
+| last180d | 2026-06-20 | 100 | 162 | 9 | 7 | 0 | 1969 |
+| 360d | 2025-12-22 | 100 | 179 | 9 | 15 | 2 | 2280 |
+| last720d | 2024-12-27 | 100 | 179 | 9 | 15 | 2 | 2574 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for headroom-desktop lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:32:29Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:24:03Z._
