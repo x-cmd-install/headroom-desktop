@@ -42,18 +42,18 @@ Total: **160,471** lines of code across **107** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 127 · **Merged PRs**: 185 · **Open PRs**: 7 · **Closed issues**: 16 · **Open issues**: 2 · **Commits**: 2680
+- **Releases**: 127 · **Merged PRs**: 185 · **Open PRs**: 8 · **Closed issues**: 16 · **Open issues**: 2 · **Commits**: 2680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 15 | 6 | 4 | 1 | 0 | 134 |
-| last60d | 2026-11-01 | 45 | 40 | 5 | 1 | 0 | 434 |
-| 90d | 2026-10-02 | 70 | 79 | 7 | 2 | 0 | 993 |
-| last180d | 2026-07-04 | 99 | 167 | 7 | 7 | 0 | 1981 |
-| 360d | 2026-01-05 | 100 | 185 | 7 | 16 | 2 | 2377 |
-| last720d | 2025-01-10 | 100 | 185 | 7 | 16 | 2 | 2680 |
+| 30d | 2026-12-02 | 15 | 5 | 5 | 1 | 0 | 134 |
+| last60d | 2026-11-02 | 45 | 39 | 6 | 1 | 0 | 434 |
+| 90d | 2026-10-03 | 68 | 78 | 8 | 2 | 0 | 993 |
+| last180d | 2026-07-05 | 99 | 167 | 8 | 7 | 0 | 1981 |
+| 360d | 2026-01-06 | 100 | 185 | 8 | 16 | 2 | 2377 |
+| last720d | 2025-01-11 | 100 | 185 | 8 | 16 | 2 | 2680 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for headroom-desktop lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:46:55Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:07:31Z._
